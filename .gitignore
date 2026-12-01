@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.zip
+config.json
+*.sqlite*
+.env*
+receipts/
+Daily chatlog/
+work/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "DingTalk Worklog"
+  short_description: "Daily DingTalk evidence and case-based work records"
+  default_prompt: "Use $isg to read my authorized DingTalk evidence and update issue and personal work records."
